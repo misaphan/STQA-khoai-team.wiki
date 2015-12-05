@@ -15,8 +15,8 @@ Sách mềm (http://sachmem.saokhuee.com/) là một ứng dụng web hỗ trợ
 ###3.Phân công
 Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4 người, nên sẽ phân chia công việc như sau:
 * Thắng, Mỹ: thực hiện unit 1 đến unit 10
-* Quân, Bộ: thực hiện unit 11 đến unit 15
-Tuy nhiên nếu test nhiều hơn phần được giao thì càng tốt.
+* Quân, Bộ: thực hiện unit 11 đến unit 20
+* Tuy nhiên nếu test nhiều hơn phần được giao thì càng tốt.
 ##II.Thiết kế kiểm thử
 ###1.Cơ sở để kiểm thử
 * Kiến thức về kiểm thử phần mềm Đặc biệt là kiểm thử hộp đen
@@ -26,16 +26,16 @@ Tuy nhiên nếu test nhiều hơn phần được giao thì càng tốt.
 Ví dụ 1 checklist:
  
 ###2.	Tạo test case bằng cách nào?
-•	Nhập vào các câu trả lời đặc biệt 
-Sai kiểu, kích thước lớn, trống,…
-•	Kiểm tra tính đúng đắn/hợp lí của các tính năng
-•	Sử dụng checklist kiểm tra giao diện. Mỗi câu hỏi trong checklist là 1 test case.
+* Nhập vào các câu trả lời đặc biệt 
+* Sai kiểu, kích thước lớn, trống,…
+* Kiểm tra tính đúng đắn/hợp lí của các tính năng
+* Sử dụng checklist kiểm tra giao diện. Mỗi câu hỏi trong checklist là 1 test case.
 VD: 
 Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)
 Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)
-3.	Các tính năng, nội dung cần kiểm thử
+###3.Các tính năng, nội dung cần kiểm thử
 Mọi thứ liên quan đến quyển sách “Tiếng Anh 3 Sách bài tập”: giao diện bài học, sự đúng sai của bài học, thừa/thiếu chức năng, chức năng lỗi…
-4.	Các tính năng, nội dung không cần kiểm thử
+###4.	Các tính năng, nội dung không cần kiểm thử
 Những chức năng chung bên ngoài như: quản lý sách, quản lý tài khoản, giao diện trang chủ,…
 III.	Thực hiện kiểm thử
 Từng người đọc kĩ phần kế hoạch và thiết kế kiểm thử rồi thực hiện kiểm thử đối tượng “Tiếng Anh 3 Sách bài tập”. Quy trình thực hiện kiểm thử cụ thể như sau:
