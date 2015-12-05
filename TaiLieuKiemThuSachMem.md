@@ -35,7 +35,7 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Sai kiểu, kích thước lớn, trống,…
 * Kiểm tra tính đúng đắn/hợp lí của các tính năng
 * Sử dụng checklist kiểm tra giao diện. Mỗi câu hỏi trong checklist là 1 test case.
-* VD: ``
+* VD:
 <ul>
     <li>Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)</li>
     <li> Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)</li>
