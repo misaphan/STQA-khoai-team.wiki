@@ -27,14 +27,16 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
 * Ví dụ 1 checklist:
 
+![image](https://cloud.githubusercontent.com/assets/15795478/11609449/7555ef22-9bb9-11e5-86db-334a141e9e30.png)
+
 ##2.Tạo test case bằng cách nào?
 * Nhập vào các câu trả lời đặc biệt 
 * Sai kiểu, kích thước lớn, trống,…
 * Kiểm tra tính đúng đắn/hợp lí của các tính năng
 * Sử dụng checklist kiểm tra giao diện. Mỗi câu hỏi trong checklist là 1 test case.
-* VD: 
-** Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)
-** Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)
+* VD: ``
+* Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)
+* Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)
 
 ###3.Các tính năng, nội dung cần kiểm thử
 * Mọi thứ liên quan đến quyển sách “Tiếng Anh 3 Sách bài tập”: giao diện bài học, sự đúng sai của bài học, thừa/thiếu chức năng, chức năng lỗi…
