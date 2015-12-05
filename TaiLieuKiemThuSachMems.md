@@ -16,6 +16,8 @@ Sách mềm (http://sachmem.saokhuee.com/) là một ứng dụng web hỗ trợ
 Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4 người, nên sẽ phân chia công việc như sau:
 * Thắng, Mỹ: thực hiện unit 1 đến unit 10
 * Quân, Bộ: thực hiện unit 11 đến unit 20
+
+
 ##II.
 ##1.Cơ sở để kiểm thử
 * Kiến thức về kiểm thử phần mềm 
