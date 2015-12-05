@@ -24,7 +24,6 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
 * Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
 Ví dụ 1 checklist:
- 
 ###2. Tạo test case bằng cách nào?
 * Nhập vào các câu trả lời đặc biệt 
 * Sai kiểu, kích thước lớn, trống,…
