@@ -32,8 +32,8 @@ Ví dụ 1 checklist:
 * Sử dụng checklist kiểm tra giao diện. Mỗi câu hỏi trong checklist là 1 test case.
 VD: 
 * Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)
-* Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)
-###3. Các tính năng, nội dung cần kiểm thử
+* Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail).  
+###3. Các tính năng, nội dung cần kiểm thử  
 * Mọi thứ liên quan đến quyển sách “Tiếng Anh 3 Sách bài tập”: giao diện bài học, sự đúng sai của bài học, thừa/thiếu chức năng, chức năng lỗi…
 ###4. Các tính năng, nội dung không cần kiểm thử
 * Những chức năng chung bên ngoài như: quản lý sách, quản lý tài khoản, giao diện trang chủ,…
