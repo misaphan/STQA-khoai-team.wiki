@@ -56,7 +56,9 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 
 ##IV.Kết quả kiểm thử
 * Kết quả của kiểm thử là tất cả những vấn đề được phát hiện và được up tại link github ở trên. Cụ thể, các vấn đề (issue) của từng thành viên xem tại các link sau:
-* [Issue của Thắng](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Athangnq1001)
-* [Issue của Mỹ](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Amisaphan)
-* [Issue của Quân](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Akhoai23)
-* [Issue của Bộ](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Aphamvabo)
+<ul>
+<li> [Issue của Thắng](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Athangnq1001)</li>
+<li> [Issue của Mỹ](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Amisaphan)</li>
+<li> [Issue của Quân](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Akhoai23)</li>
+<li>[Issue của Bộ](https://github.com/truonganhhoang/kiemthu2015/issues?utf8=%E2%9C%93&q=author%3Aphamvabo)</li>
+</ul>
