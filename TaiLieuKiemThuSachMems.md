@@ -8,7 +8,7 @@ TA3SBT – App Sách mềm
 * Hoàng Văn Quân
 
 ##I.Kế hoạch kiểm thử
-1.Giới thiệu về ứng dụng Sách mềm
+###1.Giới thiệu về ứng dụng Sách mềm
 Sách mềm (http://sachmem.saokhuee.com/) là một ứng dụng web hỗ trợ học tập. Ứng dụng cung cấp những quyển sách giáo khoa/sách bài tập/…ở dạng mềm, có thể sử dụng ngay trên máy tính thông qua trình duyệt web và có bổ sung/tích hợp nhiều tính năng và nội dung hơn so với sách cứng thông thường.
 Ứng dụng đang trong quá trình hoàn thiện, nên vẫn còn rất nhiều lỗi cần được phát hiện và xử lí.
 2.	Kế hoạch chung
