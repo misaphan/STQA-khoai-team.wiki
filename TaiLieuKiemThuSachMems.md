@@ -37,6 +37,7 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * VD: ``
 
     Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)
+
     Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)
 
 ###3.Các tính năng, nội dung cần kiểm thử
