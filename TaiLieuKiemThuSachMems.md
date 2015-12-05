@@ -21,11 +21,11 @@ Tuy nhiên nếu test nhiều hơn phần được giao thì càng tốt.
 ###1.Cơ sở để kiểm thử
 * Kiến thức về kiểm thử phần mềm Đặc biệt là kiểm thử hộp đen
 * Cảm nhận cá nhân
-Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
-•	Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
+* Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
+* Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
 Ví dụ 1 checklist:
  
-2.	Tạo test case bằng cách nào?
+###2.	Tạo test case bằng cách nào?
 •	Nhập vào các câu trả lời đặc biệt 
 Sai kiểu, kích thước lớn, trống,…
 •	Kiểm tra tính đúng đắn/hợp lí của các tính năng
