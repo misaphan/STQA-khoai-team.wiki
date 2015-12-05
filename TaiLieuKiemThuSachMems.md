@@ -14,13 +14,13 @@ Sách mềm (http://sachmem.saokhuee.com/) là một ứng dụng web hỗ trợ
 Đối tượng kiểm thử là quyển Tiếng Anh 3 Sách bài tập. Nhóm sẽ kiểm thử sách bằng cách thực hiện các bài tập của sách, sử dụng checklist kiểm tra tính dễ dùng của giao diện cũng như cảm nhận bằng kiến thức và kinh nghiệm bản thân để phát hiện ra các lỗi hoặc điểm cần cải tiến. Các lỗi này sẽ được báo cáo cho bên phát triển để họ cải tiến ứng dụng.
 ###3.Phân công
 Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4 người, nên sẽ phân chia công việc như sau:
-*Thắng, Mỹ: thực hiện unit 1 đến unit 10
-*Quân, Bộ: thực hiện unit 11 đến unit 15
+* Thắng, Mỹ: thực hiện unit 1 đến unit 10
+* Quân, Bộ: thực hiện unit 11 đến unit 15
 Tuy nhiên nếu test nhiều hơn phần được giao thì càng tốt.
 ##II.Thiết kế kiểm thử
 ###1.Cơ sở để kiểm thử
-*Kiến thức về kiểm thử phần mềm Đặc biệt là kiểm thử hộp đen
-*Cảm nhận cá nhân
+* Kiến thức về kiểm thử phần mềm Đặc biệt là kiểm thử hộp đen
+* Cảm nhận cá nhân
 Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
 •	Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
 Ví dụ 1 checklist:
