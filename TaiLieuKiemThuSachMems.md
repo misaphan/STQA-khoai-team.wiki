@@ -18,10 +18,11 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Quân, Bộ: thực hiện unit 11 đến unit 20
 
 
-##II.
-##1.Cơ sở để kiểm thử
+##II.Thiết kế kiểm thử
+###1.Cơ sở để kiểm thử
 * Kiến thức về kiểm thử phần mềm 
 * Đặc biệt là kiểm thử hộp đen
 * Cảm nhận cá nhân
 * Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
 * Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
+* Ví dụ 1 checklist:
