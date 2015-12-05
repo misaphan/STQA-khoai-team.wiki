@@ -25,26 +25,26 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
 Ví dụ 1 checklist:
  
-###2.	Tạo test case bằng cách nào?
+###2.Tạo test case bằng cách nào?
 * Nhập vào các câu trả lời đặc biệt 
 * Sai kiểu, kích thước lớn, trống,…
 * Kiểm tra tính đúng đắn/hợp lí của các tính năng
 * Sử dụng checklist kiểm tra giao diện. Mỗi câu hỏi trong checklist là 1 test case.
 VD: 
-Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)
-Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)
+* Kiểm tra xem hyperlink có nổi bật lên không?– Có (Pass)
+* Kiểm tra xem hyperlink có làm con trỏ chuột thay đổi khi rê tới không? – Không (Fail)
 ###3.Các tính năng, nội dung cần kiểm thử
-Mọi thứ liên quan đến quyển sách “Tiếng Anh 3 Sách bài tập”: giao diện bài học, sự đúng sai của bài học, thừa/thiếu chức năng, chức năng lỗi…
-###4.	Các tính năng, nội dung không cần kiểm thử
-Những chức năng chung bên ngoài như: quản lý sách, quản lý tài khoản, giao diện trang chủ,…
-III.	Thực hiện kiểm thử
-Từng người đọc kĩ phần kế hoạch và thiết kế kiểm thử rồi thực hiện kiểm thử đối tượng “Tiếng Anh 3 Sách bài tập”. Quy trình thực hiện kiểm thử cụ thể như sau:
-•	Truy cập http://sachmem.saokhuee.com/ , đăng nhập bằng  tài khoản chung của nhóm, rồi chọn sách “Tiếng Anh 3 Sách bài tập.
-•	Chọn Unit để kiểm thử theo sự phân công ở phần I (Kế hoạch kiểm thử)
-•	Thực hiện các bài tập của sách, cố gắng tìm ra các vấn đề theo như đã hướng dẫn ở phần II (Thiết kế kiểm thử)
-•	Với mỗi vấn đề tìm được, vào đây để tạo issue mô tả vấn đề, có dẫn link tới bài học liên quan.
-•	Vào đây để đánh giá mức độ nghiêm trọng của vấn đề tìm được. Điền 0 nếu không tìm thấy vấn đề nào; điền 1, 2, 3, 4 hoặc 5 ứng với mức độ nghiêm trọng tăng dần.
-IV.	Kết quả kiểm thử
+* Mọi thứ liên quan đến quyển sách “Tiếng Anh 3 Sách bài tập”: giao diện bài học, sự đúng sai của bài học, thừa/thiếu chức năng, chức năng lỗi…
+###4.Các tính năng, nội dung không cần kiểm thử
+* Những chức năng chung bên ngoài như: quản lý sách, quản lý tài khoản, giao diện trang chủ,…
+##III.Thực hiện kiểm thử
+* Từng người đọc kĩ phần kế hoạch và thiết kế kiểm thử rồi thực hiện kiểm thử đối tượng “Tiếng Anh 3 Sách bài tập”. Quy trình thực hiện kiểm thử cụ thể như sau:
+* Truy cập http://sachmem.saokhuee.com/ , đăng nhập bằng  tài khoản chung của nhóm, rồi chọn sách “Tiếng Anh 3 Sách bài tập.
+* Chọn Unit để kiểm thử theo sự phân công ở phần I (Kế hoạch kiểm thử)
+* Thực hiện các bài tập của sách, cố gắng tìm ra các vấn đề theo như đã hướng dẫn ở phần II (Thiết kế kiểm thử)
+* Với mỗi vấn đề tìm được, vào đây để tạo issue mô tả vấn đề, có dẫn link tới bài học liên quan.
+* Vào đây để đánh giá mức độ nghiêm trọng của vấn đề tìm được. Điền 0 nếu không tìm thấy vấn đề nào; điền 1, 2, 3, 4 hoặc ###5 ứng với mức độ nghiêm trọng tăng dần.
+##IV.Kết quả kiểm thử
 Kết quả của kiểm thử là tất cả những vấn đề được phát hiện và được up tại link github ở trên. Cụ thể, các vấn đề (issue) của từng thành viên xem tại các link sau:
 Issue của Thắng
 Issue của Mỹ
