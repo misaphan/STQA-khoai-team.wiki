@@ -17,7 +17,7 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Thắng, Mỹ: thực hiện unit 1 đến unit 10
 * Quân, Bộ: thực hiện unit 11 đến unit 20
 * Tuy nhiên nếu test nhiều hơn phần được giao thì càng tốt  
-##II.Thiết kế kiểm thử
+##II.
 ##1.Cơ sở để kiểm thử
 * Kiến thức về kiểm thử phần mềm 
 * Đặc biệt là kiểm thử hộp đen
