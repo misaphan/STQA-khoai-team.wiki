@@ -27,7 +27,7 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Checklist về kiểm thử giao diện (tính dễ dùng) của ứng dụng
 * Ví dụ 1 checklist:
 <ul>
-<li>![image](https://cloud.githubusercontent.com/assets/15795478/11609449/7555ef22-9bb9-11e5-86db-334a141e9e30.png)</li>
+![image](https://cloud.githubusercontent.com/assets/15795478/11609449/7555ef22-9bb9-11e5-86db-334a141e9e30.png)
 </ul>
 
 ##2.Tạo test case bằng cách nào?
