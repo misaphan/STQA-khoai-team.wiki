@@ -47,8 +47,8 @@ Yêu cầu là mỗi bài được test bởi ít nhất 2 người. Nhóm có 4
 * Truy cập http://sachmem.saokhuee.com/ , đăng nhập bằng  tài khoản chung của nhóm, rồi chọn sách “Tiếng Anh 3 Sách bài tập.
 * Chọn Unit để kiểm thử theo sự phân công ở phần I (Kế hoạch kiểm thử)
 * Thực hiện các bài tập của sách, cố gắng tìm ra các vấn đề theo như đã hướng dẫn ở phần II (Thiết kế kiểm thử)
-* Với mỗi vấn đề tìm được, vào đây để tạo issue mô tả vấn đề, có dẫn link tới bài học liên quan.
-* Vào đây để đánh giá mức độ nghiêm trọng của vấn đề tìm được. Điền 0 nếu không tìm thấy vấn đề nào; điền 1, 2, 3, 4 hoặc 5 ứng với mức độ nghiêm trọng tăng dần.
+* Với mỗi vấn đề tìm được, vào [đây](https://github.com/truonganhhoang/kiemthu2015/issues) để tạo issue mô tả vấn đề, có dẫn link tới bài học liên quan.
+* Vào [đây](https://docs.google.com/spreadsheets/d/1qlAxNqEk1Lz0XJ6bXetO4Lf8vEeSdHsPNsBu7NV1_Hc/edit?ts=565693be&pli=1#gid=1860469050&vpid=A1) để đánh giá mức độ nghiêm trọng của vấn đề tìm được. Điền 0 nếu không tìm thấy vấn đề nào; điền 1, 2, 3, 4 hoặc 5 ứng với mức độ nghiêm trọng tăng dần.
 
 ##IV.Kết quả kiểm thử
 * Kết quả của kiểm thử là tất cả những vấn đề được phát hiện và được up tại link github ở trên. Cụ thể, các vấn đề (issue) của từng thành viên xem tại các link sau:
